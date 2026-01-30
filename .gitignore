@@ -1,0 +1,17 @@
+# Veri Setlerini Gizle
+*.csv
+*.xlsx
+*.json
+
+# Model Dosyalarını Gizle
+*.pkl
+*.h5
+*.joblib
+*.pt
+model/
+
+# Gereksiz Sistem Dosyaları
+__pycache__/
+.ipynb_checkpoints/
+.env
+venv/

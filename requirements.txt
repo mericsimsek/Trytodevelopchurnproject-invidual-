@@ -1,0 +1,21 @@
+# Veri İşleme
+pandas
+numpy
+
+# Görselleştirme
+matplotlib
+seaborn
+
+# Makine Öğrenmesi & Modeller
+scikit-learn
+xgboost
+
+# Model Yorumlama (Senior Tool)
+shap
+
+# Model Kaydetme & MLOps
+joblib
+
+# Notebook Ortamı
+jupyter
+notebook
